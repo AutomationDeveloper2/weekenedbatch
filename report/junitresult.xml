@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="7.532462">
+<testsuite name="screenshot.spec.js" timestamp="2026-12-06T05:32:13.247Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.529" errors="0">
+<testcase name="screenbyconfig" classname="screenshot.spec.js" time="6.529">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\screenshot-screenbyconfig-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\screenshot-screenbyconfig-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\screenshot-screenbyconfig-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\screenshot-screenbyconfig-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › screenshot.spec.js:12:6 › screenbyconfig ────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected: "https://www.saucedemo.com/inventory.html"
+    Received: "https://www.saucedemo.com/"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="en">…</html>
+           - unexpected value "https://www.saucedemo.com/"
+
+
+      15 | await page.getByRole("textbox",{name:'Password'}).fill("secret_sauce")
+      16 | await page.getByRole("button",{name:'Login'}).click()
+    > 17 | await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
+         |                    ^
+      18 | })
+      19 |
+      20 | // use: {
+        at C:\Users\Qsp\Desktop\weekenedbatch\tests\screenshot.spec.js:17:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\screenshot-screenbyconfig-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\screenshot-screenbyconfig-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\screenshot-screenbyconfig-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\screenshot-screenbyconfig-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\screenshot-screenbyconfig-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
