@@ -12,6 +12,7 @@ class LoginPage
        await  this.username.fill(US)
       await   this.password.fill(Pwd)
       await   this.loginbutton.click()
+      await   this.loginbutton.click()
     }
 }
 export default LoginPage
